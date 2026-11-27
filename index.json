@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-21T11:02:12Z",
+  "updated": "2026-11-27T12:20:52Z",
   "files": [
     {
       "path": "windows-aarch64/liberica.json",
@@ -24,7 +24,7 @@
       "os": "windows",
       "arch": "aarch64",
       "size": 9942,
-      "sha256": "ba09a7e55ba6245489ad05a48d53a6a059d8e1a5dd693adb2cab86c5491ec114"
+      "sha256": "cb1cd6ea03f7d1ee60530d8bc479808c68c9493b622bfc902fc6b1f6e89ac468"
     },
     {
       "path": "windows-aarch64/zulu.json",
@@ -79,16 +79,16 @@
       "vendor": "temurin",
       "os": "windows",
       "arch": "x64",
-      "size": 57305,
-      "sha256": "8ab217c0a91d9d1501e3584c8339662e48b2bd83b99fe5b0a3b71fd656df406e"
+      "size": 58565,
+      "sha256": "1d598003973de520531d5d45d3bf5eab2d2a89096b85d446bfb69c8bb1a8e3b8"
     },
     {
       "path": "windows-x64/zulu.json",
       "vendor": "zulu",
       "os": "windows",
       "arch": "x64",
-      "size": 138382,
-      "sha256": "3fc294f191a4b52f51f27475a9db2811050afb18e3c3c7204552d2f4083b11b2"
+      "size": 138366,
+      "sha256": "5f332e5d90317dc53ef4af81da171d2752c8c81ea07195b2a2545f47099bd85d"
     }
   ]
 }
