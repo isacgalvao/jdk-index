@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27T12:20:52Z",
+  "updated": "2026-11-28T11:45:51Z",
   "files": [
     {
       "path": "windows-aarch64/liberica.json",
@@ -79,8 +79,8 @@
       "vendor": "temurin",
       "os": "windows",
       "arch": "x64",
-      "size": 58565,
-      "sha256": "1d598003973de520531d5d45d3bf5eab2d2a89096b85d446bfb69c8bb1a8e3b8"
+      "size": 58986,
+      "sha256": "80c4154e6359aba289e9fe1b75489cfd78f96fea0ab230992de2fcd24f393190"
     },
     {
       "path": "windows-x64/zulu.json",
