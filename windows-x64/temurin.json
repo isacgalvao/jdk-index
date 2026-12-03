@@ -26,6 +26,18 @@
   {
     "tool": "java",
     "vendor": "temurin",
+    "version": "27.0.1.1+4",
+    "os": "windows",
+    "arch": "x64",
+    "release_status": "ga",
+    "lts": false,
+    "size": 142778498,
+    "sha256": "e3e9ac4d0f9213ae8b79021063bcfe3111aabf42b94b9a28e836fe75e719fd87",
+    "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.1_4.zip"
+  },
+  {
+    "tool": "java",
+    "vendor": "temurin",
     "version": "27.0.1",
     "os": "windows",
     "arch": "x64",
@@ -1070,6 +1082,18 @@
   {
     "tool": "java",
     "vendor": "temurin",
+    "version": "11.0.34-ea+1",
+    "os": "windows",
+    "arch": "x64",
+    "release_status": "ea",
+    "lts": true,
+    "size": 199519295,
+    "sha256": "3b1a32a31de290024c312cc6027c905f657114f10a2a36273b00079e32c40316",
+    "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.34%2B1-ea-beta/OpenJDK11U-jdk_x64_windows_hotspot_11.0.34_1-ea.zip"
+  },
+  {
+    "tool": "java",
+    "vendor": "temurin",
     "version": "11.0.33.1+1",
     "os": "windows",
     "arch": "x64",
@@ -1078,18 +1102,6 @@
     "size": 199546220,
     "sha256": "e4018284a707cbf7b76ac0daaaa8cfad256fb3282a4b0c1d8b2da2e8f3d14fcb",
     "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_windows_hotspot_11.0.33.1_1.zip"
-  },
-  {
-    "tool": "java",
-    "vendor": "temurin",
-    "version": "11.0.33.1-ea+1",
-    "os": "windows",
-    "arch": "x64",
-    "release_status": "ea",
-    "lts": true,
-    "size": 199550601,
-    "sha256": "d5f5d7a533d214a224659b9f92ec73a8364b8f7dd978f972f46e54bf5a4c88b1",
-    "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1-ea-beta/OpenJDK11U-jdk_x64_windows_hotspot_11.0.33.1_1-ea.zip"
   },
   {
     "tool": "java",
@@ -1406,14 +1418,26 @@
   {
     "tool": "java",
     "vendor": "temurin",
-    "version": "8.0.522-ea+2",
+    "version": "8.0.522-ea+3",
     "os": "windows",
     "arch": "x64",
     "release_status": "ea",
     "lts": true,
-    "size": 106509712,
-    "sha256": "b86d749e43aee9da9e82bc9ac421e15857bdc38e903f358e68913ee776229cd8",
-    "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u522-b02-ea-beta/OpenJDK8U-jdk_x64_windows_hotspot_8u522b02-ea.zip"
+    "size": 106526509,
+    "sha256": "604e3250006d16bbe615edb93e644c1dfd20dceceae790e7b871b0097b0bd4dd",
+    "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u522-b03-ea-beta/OpenJDK8U-jdk_x64_windows_hotspot_8u522b03-ea.zip"
+  },
+  {
+    "tool": "java",
+    "vendor": "temurin",
+    "version": "8.0.514+1",
+    "os": "windows",
+    "arch": "x64",
+    "release_status": "ga",
+    "lts": true,
+    "size": 106534452,
+    "sha256": "c26f8d03fdebd096851fd1affedf1bffea065073931caa898ea4af64d06e8a47",
+    "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.zip"
   },
   {
     "tool": "java",

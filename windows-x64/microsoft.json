@@ -2,6 +2,18 @@
   {
     "tool": "java",
     "vendor": "microsoft",
+    "version": "25.0.5.1+1",
+    "os": "windows",
+    "arch": "x64",
+    "release_status": "ga",
+    "lts": true,
+    "size": 221478876,
+    "sha256": "0c5f4cbd780990d48727d7b65a7be042936548938b286587748f1c71415cf8ee",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-25.0.5.1-1-windows-x64.zip"
+  },
+  {
+    "tool": "java",
+    "vendor": "microsoft",
     "version": "25.0.5.1",
     "os": "windows",
     "arch": "x64",
@@ -103,9 +115,9 @@
     "arch": "x64",
     "release_status": "ga",
     "lts": true,
-    "size": 201469095,
-    "sha256": "071c10e8e7fa62cfef83137b152f5f40e37012dd48e4d5586c5125667cf0b8de",
-    "url": "https://aka.ms/download-jdk/microsoft-jdk-21.0.13.1-windows-x64.zip"
+    "size": 202060375,
+    "sha256": "206e1fff36e6651cf3317901f185b66e755b4a4cbac916260b3595444deb5452",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-21.0.13.1-1-windows-x64.zip"
   },
   {
     "tool": "java",
@@ -295,9 +307,9 @@
     "arch": "x64",
     "release_status": "ga",
     "lts": true,
-    "size": 187256687,
-    "sha256": "a07e270f86aec056d9c2acf981eb64a38e30814dacfadbc5f80f31c55d5a4427",
-    "url": "https://aka.ms/download-jdk/microsoft-jdk-17.0.21.1-windows-x64.zip"
+    "size": 187838519,
+    "sha256": "364901796b376c427b4a0ff1caebc7ed37c0b055d6a1846b2e2258fc3b166683",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-17.0.21.1-1-windows-x64.zip"
   },
   {
     "tool": "java",
@@ -631,9 +643,9 @@
     "arch": "x64",
     "release_status": "ga",
     "lts": true,
-    "size": 191341941,
-    "sha256": "a1a1f6bebdd0cd4e15115e3c26b8f6769ac4b0d52056d6fb4a9df0b8499be1e5",
-    "url": "https://aka.ms/download-jdk/microsoft-jdk-11.0.33.1-windows-x64.zip"
+    "size": 191890655,
+    "sha256": "6311c3ddaddb458c72b2bdfdb4c1e8f457b0f5b9d21d0121c34551bb740f4a11",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-11.0.33.1-1-windows-x64.zip"
   },
   {
     "tool": "java",

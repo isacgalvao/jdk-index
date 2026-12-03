@@ -2,6 +2,18 @@
   {
     "tool": "java",
     "vendor": "microsoft",
+    "version": "25.0.5.1+1",
+    "os": "windows",
+    "arch": "aarch64",
+    "release_status": "ga",
+    "lts": true,
+    "size": 216477474,
+    "sha256": "7d1489ade6ba540211efe5a288c73e8315584d5023da1d2a341428ad15640c9c",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-25.0.5.1-1-windows-aarch64.zip"
+  },
+  {
+    "tool": "java",
+    "vendor": "microsoft",
     "version": "25.0.5.1",
     "os": "windows",
     "arch": "aarch64",
@@ -103,9 +115,9 @@
     "arch": "aarch64",
     "release_status": "ga",
     "lts": true,
-    "size": 196808102,
-    "sha256": "f2b0a3b3f684131c209b3d0f886d985bc6f5a1861cb4c3a4ea1450dd00218e7d",
-    "url": "https://aka.ms/download-jdk/microsoft-jdk-21.0.13.1-windows-aarch64.zip"
+    "size": 197401379,
+    "sha256": "3545c14d3706dbea3165e8ab9bcc157f62ebed0da917b984cc02f577597ec991",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-21.0.13.1-1-windows-aarch64.zip"
   },
   {
     "tool": "java",
@@ -295,9 +307,9 @@
     "arch": "aarch64",
     "release_status": "ga",
     "lts": true,
-    "size": 182918237,
-    "sha256": "a352b538a9967a2361ed15ee3b560b1668e66ab89bdef4551ac2905c01cd9e57",
-    "url": "https://aka.ms/download-jdk/microsoft-jdk-17.0.21.1-windows-aarch64.zip"
+    "size": 183505174,
+    "sha256": "40aa108f0aa028b26241a82e4787449139a98601f6e027504af82a191659abd8",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-17.0.21.1-1-windows-aarch64.zip"
   },
   {
     "tool": "java",
@@ -631,9 +643,9 @@
     "arch": "aarch64",
     "release_status": "ga",
     "lts": true,
-    "size": 186954644,
-    "sha256": "8465210c214c4e96e1b88652e2f2073816ff0785adaad6c28c23e9ddd292bab8",
-    "url": "https://aka.ms/download-jdk/microsoft-jdk-11.0.33.1-windows-aarch64.zip"
+    "size": 187506767,
+    "sha256": "5a4a0f5448da11c756a7d45e2030d3063bce78d05630b16129c326dacea3d7da",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-11.0.33.1-1-windows-aarch64.zip"
   },
   {
     "tool": "java",
