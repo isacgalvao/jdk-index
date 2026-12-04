@@ -374,14 +374,14 @@
   {
     "tool": "java",
     "vendor": "temurin",
-    "version": "21.0.14-ea+4",
+    "version": "21.0.14-ea+5",
     "os": "windows",
     "arch": "x64",
     "release_status": "ea",
     "lts": true,
-    "size": 205635884,
-    "sha256": "cf7ce78a510be94d4a51c827678c23d52e47e03d16ee8ac742aaa40fc37674bf",
-    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.14%2B4-ea-beta/OpenJDK21U-jdk_x64_windows_hotspot_21.0.14_4-ea.zip"
+    "size": 205638190,
+    "sha256": "311d505b81596d2ef91886dbfad4dccc5ad8e6d34a2ac05f70ed3d58b473a704",
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.14%2B5-ea-beta/OpenJDK21U-jdk_x64_windows_hotspot_21.0.14_5-ea.zip"
   },
   {
     "tool": "java",
@@ -734,14 +734,14 @@
   {
     "tool": "java",
     "vendor": "temurin",
-    "version": "17.0.22-ea+4",
+    "version": "17.0.22-ea+5",
     "os": "windows",
     "arch": "x64",
     "release_status": "ea",
     "lts": true,
-    "size": 191255006,
-    "sha256": "9b5a05044ff3c037f09c6e9b33c1dca8e68bd1253dc8c7ca2d2753c94f8922a4",
-    "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.22%2B4-ea-beta/OpenJDK17U-jdk_x64_windows_hotspot_17.0.22_4-ea.zip"
+    "size": 191265379,
+    "sha256": "2dd77780fc9cfbea2c359fe9f188d036af24cc4e8ea440a8fcef3bc7e10126c3",
+    "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.22%2B5-ea-beta/OpenJDK17U-jdk_x64_windows_hotspot_17.0.22_5-ea.zip"
   },
   {
     "tool": "java",

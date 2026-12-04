@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T02:17:19Z",
+  "updated": "2026-12-04T04:17:40Z",
   "files": [
     {
       "path": "windows-aarch64/liberica.json",
@@ -24,7 +24,7 @@
       "os": "windows",
       "arch": "aarch64",
       "size": 9942,
-      "sha256": "cb1cd6ea03f7d1ee60530d8bc479808c68c9493b622bfc902fc6b1f6e89ac468"
+      "sha256": "cbd9f824030911d4f50299ebe16a1f94455bd65c9519aed07cfa99941bdea532"
     },
     {
       "path": "windows-aarch64/zulu.json",
@@ -80,7 +80,7 @@
       "os": "windows",
       "arch": "x64",
       "size": 59808,
-      "sha256": "563ff73ec997d01b23a34441a2e5308726d931912f0d228277f4691d7a9ec870"
+      "sha256": "0694f94acdde9f9167202f0ec969adec429e7f7645c7ea41b14d3cce4c01c1b1"
     },
     {
       "path": "windows-x64/zulu.json",
